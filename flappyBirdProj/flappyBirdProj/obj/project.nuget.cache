@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "wmTnOyZwu5k=",
+  "success": true,
+  "projectFilePath": "/Users/krzysztofjusko/Documents/Computer Science/flappyBirdProject/flappyBirdProj/flappyBirdProj/flappyBirdProj.csproj",
+  "expectedPackageFiles": [
+    "/Users/krzysztofjusko/.nuget/packages/monogame.content.builder.task/3.8.6.1/monogame.content.builder.task.3.8.6.1.nupkg.sha512",
+    "/Users/krzysztofjusko/.nuget/packages/monogame.framework.native/3.8.5/monogame.framework.native.3.8.5.nupkg.sha512",
+    "/Users/krzysztofjusko/.nuget/packages/monogame.runtime.linux.vulkan/3.8.5/monogame.runtime.linux.vulkan.3.8.5.nupkg.sha512",
+    "/Users/krzysztofjusko/.nuget/packages/monogame.runtime.mac.vulkan/3.8.5/monogame.runtime.mac.vulkan.3.8.5.nupkg.sha512",
+    "/Users/krzysztofjusko/.nuget/packages/monogame.runtime.windows.vulkan/3.8.5/monogame.runtime.windows.vulkan.3.8.5.nupkg.sha512",
+    "/Users/krzysztofjusko/.nuget/packages/microsoft.netcore.app.ref/9.0.20/microsoft.netcore.app.ref.9.0.20.nupkg.sha512",
+    "/Users/krzysztofjusko/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.20/microsoft.aspnetcore.app.ref.9.0.20.nupkg.sha512",
+    "/Users/krzysztofjusko/.nuget/packages/microsoft.netcore.app.host.osx-arm64/9.0.20/microsoft.netcore.app.host.osx-arm64.9.0.20.nupkg.sha512"
+  ],
+  "logs": []
+}
