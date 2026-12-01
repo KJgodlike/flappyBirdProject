@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("flappyBirdProj")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+73b4dfaf29772bd5371325c8767625fb58c0fd70")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+397bc520db0e4113fa2dc52f708fe7e29c2717a7")]
 [assembly: System.Reflection.AssemblyProductAttribute("flappyBirdProj")]
 [assembly: System.Reflection.AssemblyTitleAttribute("flappyBirdProj")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
